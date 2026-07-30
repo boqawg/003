@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260730-05-6814160","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Broken Glyph":"YADZ-exUkv0,0","Canva Sans":"YAFdJjTk5UU,0","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Ghost Mono":"YAHO2EIdDP0,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YADy3sAhvXQ,0","Oleo Script":"YACgEQQ14jI,0","Playfair Display":"YAFdJhem5V8,1","Poppins":"YAE5fPSY9qM,0","Press Start 2P":"YAFyGr-8pmQ,0","Source Sans 3":"YAG4lO1Mj10,0","Space Grotesk":"YAHO2sjPCSM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Trebuchet MS":"YAFcfrglpVA,0","Verdana":"YAGzXTctYtQ,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0"}}');</script><script src="/_sdk/a27874207e105461.telemetry_sdk.js" integrity="sha512-wgI5N9F7oA2h3vH+benMYIv4wGqTct4nKWakqgvfgRyBLmfYq8q/fi6gkfWKd2hMsyN+VQ/qOAOpxybwkcoxlA=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milano Architecture Studio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Raleway:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+        :root { --beige: #F5F0E8; --black: #1A1A1A; --mustard: #C4A035; --bronze: #8B7355; }
+        body { font-family: 'Raleway', sans-serif; }
+        .font-serif { font-family: 'Libre Baskerville', serif; }
+        .project-item { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .project-item.visible { opacity: 1; transform: translateY(0); }
+        .project-item img { transition: transform 0.6s ease; }
+        .project-item:hover img { transform: scale(1.03); }
+        .modal-overlay { opacity: 0; pointer-events: none; transition: opacity 0.4s ease; }
+        .modal-overlay.active { opacity: 1; pointer-events: all; }
+        .modal-content { transform: scale(0.95); transition: transform 0.4s ease; }
+        .modal-overlay.active .modal-content { transform: scale(1); }
+        html { scroll-behavior: smooth; }
+    </style>
+  <script src="/_sdk/935a53bc2e11fb8d.data_sdk.js" integrity="sha512-qr2oyPnEys1WebcOABaRh6hG77r5PWpqeWW6JTKbRJqly/INsfBi31CVNlTmHqjgeLpkVmmHZJUdxSx/32tOFQ=="></script>
+  <script src="/_sdk/6030e540d4419216.resizing_sdk.js" type="text/javascript" integrity="sha512-b5KWzyoXsbWP4smq4sftIi6Kts4YVBpBsz0BwCViwbBJkK64a3/Z6ZMdWA+qnplNcXw4mhZeqvQi3mOosiRJdA=="></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full min-h-screen"><!-- Header -->
+  <header class="px-8 md:px-16 py-8 flex justify-between items-center">
+   <h1 data-template-id="studio-name" class="canva-text font-serif tracking-wide"></h1>
+   <nav class="hidden md:flex gap-8"><a href="#home" data-template-id="nav-home" class="canva-link cursor-pointer text-sm uppercase tracking-widest"></a> <a href="#projects" data-template-id="nav-projects" class="canva-link cursor-pointer text-sm uppercase tracking-widest"></a> <a href="#about" data-template-id="nav-about" class="canva-link cursor-pointer text-sm uppercase tracking-widest"></a> <a href="#contact" data-template-id="nav-contact" class="canva-link cursor-pointer text-sm uppercase tracking-widest"></a>
+   </nav>
+  </header>
+  <main><!-- Hero -->
+   <section id="home" class="px-8 md:px-16 pt-8 pb-20">
+    <div class="grid grid-cols-12 gap-4 items-end">
+     <div class="col-span-12 md:col-span-8 overflow-hidden"><img data-template-id="hero-image" class="canva-image w-full h-[60vh] object-cover" loading="lazy">
+     </div>
+     <div class="col-span-12 md:col-span-4 pb-4">
+      <p data-template-id="hero-tagline" class="canva-text font-serif italic text-lg leading-relaxed"></p>
+     </div>
+    </div>
+   </section><!-- About -->
+   <section id="about" class="px-8 md:px-16 py-20">
+    <div class="grid grid-cols-12 gap-8 items-center">
+     <div class="col-span-12 md:col-span-5 overflow-hidden"><img data-template-id="about-image" class="canva-image w-full h-[40vh] object-cover" loading="lazy">
+     </div>
+     <div class="col-span-12 md:col-span-7 space-y-6">
+      <h2 data-template-id="about-title" class="canva-text font-serif"></h2>
+      <p data-template-id="about-desc-1" class="canva-text leading-relaxed"></p>
+      <p data-template-id="about-desc-2" class="canva-text leading-relaxed"></p>
+      <div class="grid grid-cols-3 gap-4 pt-4">
+       <div class="text-center">
+        <p data-template-id="stat-1-number" class="canva-text font-serif text-2xl"></p>
+        <p data-template-id="stat-1-label" class="canva-text text-xs uppercase tracking-widest mt-1"></p>
+       </div>
+       <div class="text-center">
+        <p data-template-id="stat-2-number" class="canva-text font-serif text-2xl"></p>
+        <p data-template-id="stat-2-label" class="canva-text text-xs uppercase tracking-widest mt-1"></p>
+       </div>
+       <div class="text-center">
+        <p data-template-id="stat-3-number" class="canva-text font-serif text-2xl"></p>
+        <p data-template-id="stat-3-label" class="canva-text text-xs uppercase tracking-widest mt-1"></p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Projects -->
+   <section id="projects" class="px-8 md:px-16 pb-24">
+    <h2 data-template-id="section-title" class="canva-text font-serif mb-16"></h2>
+    <div class="grid grid-cols-12 gap-5 md:gap-8">
+     <div class="col-span-12 md:col-span-7 project-item cursor-pointer" onclick="openModal(0)">
+      <div class="overflow-hidden">
+       <img data-template-id="project-1-image" class="canva-image w-full h-[45vh] object-cover" loading="lazy">
+      </div>
+      <p data-template-id="project-1-title" class="canva-text mt-3 text-sm uppercase tracking-widest"></p>
+     </div>
+     <div class="col-span-12 md:col-span-5 md:mt-24 project-item cursor-pointer" onclick="openModal(1)">
+      <div class="overflow-hidden">
+       <img data-template-id="project-2-image" class="canva-image w-full h-[35vh] object-cover" loading="lazy">
+      </div>
+      <p data-template-id="project-2-title" class="canva-text mt-3 text-sm uppercase tracking-widest"></p>
+     </div>
+     <div class="col-span-12 md:col-span-4 project-item cursor-pointer" onclick="openModal(2)">
+      <div class="overflow-hidden">
+       <img data-template-id="project-3-image" class="canva-image w-full h-[40vh] object-cover" loading="lazy">
+      </div>
+      <p data-template-id="project-3-title" class="canva-text mt-3 text-sm uppercase tracking-widest"></p>
+     </div>
+     <div class="col-span-12 md:col-span-8 md:mt-16 project-item cursor-pointer" onclick="openModal(3)">
+      <div class="overflow-hidden">
+       <img data-template-id="project-4-image" class="canva-image w-full h-[50vh] object-cover" loading="lazy">
+      </div>
+      <p data-template-id="project-4-title" class="canva-text mt-3 text-sm uppercase tracking-widest"></p>
+     </div>
+     <div class="col-span-12 md:col-span-6 md:col-start-2 project-item cursor-pointer" onclick="openModal(4)">
+      <div class="overflow-hidden">
+       <img data-template-id="project-5-image" class="canva-image w-full h-[38vh] object-cover" loading="lazy">
+      </div>
+      <p data-template-id="project-5-title" class="canva-text mt-3 text-sm uppercase tracking-widest"></p>
+     </div>
+     <div class="col-span-12 md:col-span-4 md:mt-12 project-item cursor-pointer" onclick="openModal(5)">
+      <div class="overflow-hidden">
+       <img data-template-id="project-6-image" class="canva-image w-full h-[32vh] object-cover" loading="lazy">
+      </div>
+      <p data-template-id="project-6-title" class="canva-text mt-3 text-sm uppercase tracking-widest"></p>
+     </div>
+    </div>
+   </section><!-- Order Form -->
+   <section id="order" class="px-8 md:px-16 py-20" style="background: rgba(196,160,53,0.06);">
+    <div class="max-w-2xl mx-auto">
+     <h2 data-template-id="form-title" class="canva-text font-serif text-center mb-4"></h2>
+     <p data-template-id="form-subtitle" class="canva-text text-center mb-12"></p>
+     <form id="inquiry-form" class="space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+       <div><label data-template-id="form-name-label" for="fname" class="canva-text block text-sm uppercase tracking-widest mb-2"></label> <input id="fname" type="text" required class="w-full border-b border-current bg-transparent py-2 outline-none" style="border-color: var(--bronze);">
+       </div>
+       <div><label data-template-id="form-email-label" for="femail" class="canva-text block text-sm uppercase tracking-widest mb-2"></label> <input id="femail" type="email" required class="w-full border-b border-current bg-transparent py-2 outline-none" style="border-color: var(--bronze);">
+       </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+       <div><label data-template-id="form-phone-label" for="fphone" class="canva-text block text-sm uppercase tracking-widest mb-2"></label> <input id="fphone" type="tel" class="w-full border-b border-current bg-transparent py-2 outline-none" style="border-color: var(--bronze);">
+       </div>
+       <div><label data-template-id="form-service-label" for="fservice" class="canva-text block text-sm uppercase tracking-widest mb-2"></label> <select id="fservice" required class="w-full border-b bg-transparent py-2 outline-none" style="border-color: var(--bronze);"> <option value="">—</option> <option value="interior">Interior Design</option> <option value="architecture">Architecture</option> <option value="renovation">Renovation</option> <option value="consultation">Consultation</option> </select>
+       </div>
+      </div>
+      <div><label data-template-id="form-message-label" for="fmessage" class="canva-text block text-sm uppercase tracking-widest mb-2"></label> <textarea id="fmessage" rows="4" class="w-full border-b bg-transparent py-2 outline-none resize-none" style="border-color: var(--bronze);"></textarea>
+      </div>
+      <div class="text-center pt-4"><button data-template-id="form-submit-btn" type="submit" class="canva-button px-10 py-3 uppercase tracking-widest text-sm transition-opacity hover:opacity-80"></button>
+      </div>
+      <p id="form-success" class="hidden text-center text-green-700 font-medium mt-4">✓ Your inquiry has been submitted successfully.</p>
+      <p id="form-error" class="hidden text-center text-red-600 font-medium mt-4">Something went wrong. Please try again.</p>
+     </form>
+    </div>
+   </section><!-- Footer / Contact -->
+   <footer id="contact" data-template-id="footer-section" class="canva-footer px-8 md:px-16 py-16">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+     <div>
+      <p data-template-id="footer-brand" class="canva-text font-serif mb-4"></p>
+      <p data-template-id="footer-tagline" class="canva-text text-sm leading-relaxed"></p>
+     </div>
+     <div>
+      <p data-template-id="footer-contact-title" class="canva-text uppercase text-xs tracking-widest mb-4"></p>
+      <p data-template-id="footer-address" class="canva-text text-sm mb-2"></p>
+      <p data-template-id="footer-phone" class="canva-text text-sm mb-2"></p>
+      <p data-template-id="footer-email" class="canva-text text-sm"></p>
+     </div>
+     <div>
+      <p data-template-id="footer-hours-title" class="canva-text uppercase text-xs tracking-widest mb-4"></p>
+      <p data-template-id="footer-hours-1" class="canva-text text-sm mb-2"></p>
+      <p data-template-id="footer-hours-2" class="canva-text text-sm"></p>
+     </div>
+    </div>
+    <div class="max-w-5xl mx-auto mt-12 pt-8 border-t" style="border-color: var(--bronze);">
+     <p data-template-id="footer-copyright" class="canva-text text-xs text-center tracking-wide"></p>
+    </div>
+   </footer>
+  </main><!-- Modal -->
+  <div id="modal" class="modal-overlay fixed inset-0 z-50 flex items-center justify-center p-4" style="background:rgba(26,26,26,0.85)" onclick="closeModal(event)">
+   <div class="modal-content bg-white max-w-4xl w-full max-h-[90vh] overflow-auto" onclick="event.stopPropagation()">
+    <div class="relative"><button onclick="closeModal()" class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center text-2xl" aria-label="Close">×</button> <img id="modal-img" class="w-full h-[55vh] object-cover" loading="lazy">
+     <div class="p-8">
+      <h3 id="modal-title" class="font-serif text-xl mb-3"></h3>
+      <p id="modal-desc" class="text-sm leading-relaxed opacity-70"></p>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script src="/_sdk/b23f1f6ec78e9bd4.editing_sdk.js" integrity="sha512-WFdQutvUZzxrmcHkL8cbfuFDTeF8Cn8Bt3yqX/a/OdiqPz/t9UcjsIsZK7D+tMTmC2JTwhwRJNyfcHmIWhG8Wg=="></script>
+  <script>
+        const projects = [
+            { imgId: 'project-1-image', titleId: 'project-1-title', desc: 'Residential interior with warm neutral tones and Italian craftsmanship.' },
+            { imgId: 'project-2-image', titleId: 'project-2-title', desc: 'Geometric concrete facade blending modern aesthetics with urban context.' },
+            { imgId: 'project-3-image', titleId: 'project-3-title', desc: 'Minimalist kitchen featuring marble and wood in harmonious balance.' },
+            { imgId: 'project-4-image', titleId: 'project-4-title', desc: 'Elegant bathroom design with chevron tiles and contemporary fixtures.' },
+            { imgId: 'project-5-image', titleId: 'project-5-title', desc: 'Open-plan office design maximizing natural light and collaborative space.' },
+            { imgId: 'project-6-image', titleId: 'project-6-title', desc: 'Sculptural spiral staircase as architectural focal point.' }
+        ];
+
+        function openModal(idx) {
+            const p = projects[idx];
+            const imgEl = document.querySelector(`[data-template-id="${p.imgId}"]`);
+            document.getElementById('modal-img').src = imgEl.src || '';
+            document.getElementById('modal-title').textContent = document.querySelector(`[data-template-id="${p.titleId}"]`).textContent;
+            document.getElementById('modal-desc').textContent = p.desc;
+            document.getElementById('modal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(e) {
+            if (e && e.target !== document.getElementById('modal')) return;
+            document.getElementById('modal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        document.querySelector('#modal button').addEventListener('click', () => {
+            document.getElementById('modal').classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        // Scroll reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.project-item').forEach((el, i) => {
+            el.style.transitionDelay = `${i * 0.1}s`;
+            observer.observe(el);
+        });
+
+        // Form submission
+        const dataHandler = { onDataChanged(data) {} };
+
+        (async () => {
+            const initResult = await window.dataSdk.init(dataHandler);
+            if (!initResult.isOk) console.error('SDK init failed');
+        })();
+
+        document.getElementById('inquiry-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.querySelector('[data-template-id="form-submit-btn"]');
+            btn.disabled = true;
+            btn.style.opacity = '0.5';
+            document.getElementById('form-success').classList.add('hidden');
+            document.getElementById('form-error').classList.add('hidden');
+
+            const result = await window.dataSdk.create({
+                name: document.getElementById('fname').value,
+                email: document.getElementById('femail').value,
+                phone: document.getElementById('fphone').value || '',
+                service_type: document.getElementById('fservice').value,
+                message: document.getElementById('fmessage').value || '',
+                submitted_at: new Date().toISOString()
+            });
+
+            btn.disabled = false;
+            btn.style.opacity = '1';
+
+            if (result.isOk) {
+                document.getElementById('form-success').classList.remove('hidden');
+                document.getElementById('inquiry-form').reset();
+            } else {
+                document.getElementById('form-error').classList.remove('hidden');
+            }
+        });
+
+        lucide.createIcons();
+    </script>
+ </body>
+</html>
